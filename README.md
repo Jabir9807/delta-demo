@@ -1,2 +1,2 @@
 # delta-demo
-For my class pra 
+For my class practice 
